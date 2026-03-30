@@ -8,7 +8,10 @@ img width="778" height="362" alt="image" src="https://github.com/user-attachment
 
 
 # Tabulation with readings
+<img width="1316" height="981" alt="image" src="https://github.com/user-attachments/assets/2946c10e-9785-4c0d-8119-d03c0b7ca97b" />
 
-## Semilog plotted Graph
+## CALCULATION
+<img width="1054" height="1461" alt="image" src="https://github.com/user-attachments/assets/502a6602-b165-4615-8a52-6d58af96c915" />
 
-<img width="697" height="292" alt="image" src="https://github.com/user-attachments/assets/931385be-3c78-4682-a10c-1924b3faa1d4" />
+## RESULT
+<img width="1411" height="1185" alt="image" src="https://github.com/user-attachments/assets/8afb1fe9-126d-4f09-8a87-7f10d0da99c9" />
